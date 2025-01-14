@@ -1,0 +1,134 @@
+# Welcome to the NGAGE wiki!
+
+NGAGE is a project used as a semi automation solution for data formatting. NGAGE will take a bunch of CSV file and spewing out a ready to digest excel file. This application is still highly dependent on the code and can't be use in a highly customizable needs.
+
+## To Do list
+
+Though this application can be use as is and work as intended in the developing stage, this is some of the improvement that can be implemented.
+
+- [ ] CSV Sniffing
+- [ ] Error code
+- [ ] General code cleaning
+
+All of the list above is not necessarily hinder the purposes of the application in general.
+
+# Files Input
+
+NGAGE accepting a CSV file in a variety of encoding[^1]. But, to be safe, just use UTF-8 encoding which is widely acceptable as the standardized encoding for text file. If by any chance you are not sure which encoding your files is, you can use plenty of online converting services to ensure this application is run smoothly.
+
+[^1]: [filehelper.py:24-122](https://github.com/koetjeengdjalanan/NGAGE/blob/main/helper/filehandler.py#L24C1-L24C9)
+
+<details>
+<summary>Encoding List</summary>
+
+```python
+...
+        self.encodingList: list = [
+            "ascii",
+            "big5",
+            "big5hkscs",
+            "cp037",
+            "cp273",
+            "cp424",
+            "cp437",
+            "cp500",
+            "cp720",
+            "cp737",
+            "cp775",
+            "cp850",
+            "cp852",
+            "cp855",
+            "cp856",
+            "cp857",
+            "cp858",
+            "cp860",
+            "cp861",
+            "cp862",
+            "cp863",
+            "cp864",
+            "cp865",
+            "cp866",
+            "cp869",
+            "cp874",
+            "cp875",
+            "cp932",
+            "cp949",
+            "cp950",
+            "cp1006",
+            "cp1026",
+            "cp1125",
+            "cp1140",
+            "cp1250",
+            "cp1251",
+            "cp1252",
+            "cp1253",
+            "cp1254",
+            "cp1255",
+            "cp1256",
+            "cp1257",
+            "cp1258",
+            "euc-jp",
+            "euc-jis-2004",
+            "euc-jisx0213",
+            "euc-kr",
+            "gb2312",
+            "gbk",
+            "gb18030",
+            "hz",
+            "iso2022-jp",
+            "iso2022-jp-1",
+            "iso2022-jp-2",
+            "iso2022-jp-2004",
+            "iso2022-jp-3",
+            "iso2022-jp-ext",
+            "iso2022-kr",
+            "latin-1",
+            "iso8859-2",
+            "iso8859-3",
+            "iso8859-4",
+            "iso8859-5",
+            "iso8859-6",
+            "iso8859-7",
+            "iso8859-8",
+            "iso8859-9",
+            "iso8859-10",
+            "iso8859-11",
+            "iso8859-13",
+            "iso8859-14",
+            "iso8859-15",
+            "iso8859-16",
+            "johab",
+            "koi8-r",
+            "koi8-t",
+            "koi8-u",
+            "kz1048",
+            "mac-cyrillic",
+            "mac-greek",
+            "mac-iceland",
+            "mac-latin2",
+            "mac-roman",
+            "mac-turkish",
+            "ptcp154",
+            "shift-jis",
+            "shift-jis-2004",
+            "shift-jisx0213",
+            "utf-32",
+            "utf-32-be",
+            "utf-32-le",
+            "utf-16",
+            "utf-16-be",
+            "utf-16-le",
+            "utf-7",
+            "utf-8",
+            "utf-8-sig",
+        ]
+...
+```
+
+</details>
+
+## Files Input on UI
+
+To put your files address to be processed, this application use the text input with the behaviour of a button.
+
+![NGAGEUI](https://github.com/user-attachments/assets/97aadde4-a38f-4d87-beb9-ba6e3d84d862)
