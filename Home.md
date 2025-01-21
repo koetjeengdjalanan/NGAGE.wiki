@@ -164,8 +164,8 @@ flowchart LR
     still --> |yes| when
     still --> |no| finish([Finish])
 
-    click ltErr "https://github.com" "COM-LT-0001" _blank
-    click flErr "https://github.com" "COM-FI-0001" _blank
+    click ltErr "https://github.com/koetjeengdjalanan/NGAGE/wiki/ERRCode#Lookup-Table---LT" "Common LT 0001" _blank
+    click flErr "https://github.com/koetjeengdjalanan/NGAGE/wiki/ERRCode#File-Input---FI" "Common FI 0001" _blank
 
 ```
 
