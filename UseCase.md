@@ -20,8 +20,8 @@ flowchart LR
     tabulate --> Capacity & Availability --> form[/fill out form/]
     form --> confirm([confirm])
 
-    click Capacity "#capacity" "capacity" _self
-    click Availability "#availability" "availability" _self
+    click Capacity "https://github.com/koetjeengdjalanan/NGAGE/wiki/UseCase#capacity" "capacity" _self
+    click Availability "https://github.com/koetjeengdjalanan/NGAGE/wiki/UseCase#availability" "availability" _self
 ```
 
 ## Usage
