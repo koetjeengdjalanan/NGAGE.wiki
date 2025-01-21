@@ -4,6 +4,7 @@ NGAGE is a project used as a semi automation solution for data formatting. NGAGE
 
 NGAGE is built from the ground up to meet one very niche needs by the first client. NGAGE use [CustomTKInter](https://github.com/TomSchimansky/CustomTkinter) extensively as the main UI framework / library and highly dependent on it.
 
+> [!IMPORTANT]
 > 🥳 Shout out to [CTK Dev Contributor](https://github.com/TomSchimansky/CustomTkinter/graphs/contributors) and Community. 🎉
 
 ## To Do list
@@ -19,9 +20,7 @@ All of the list above is not necessarily hinder the purposes of the application 
 
 ## Files Input
 
-NGAGE accepting a CSV file in a variety of encoding[^enc-ref]. But, to be safe, just use UTF-8 encoding which is widely acceptable as the standardized encoding for text file. If by any chance you are not sure which encoding your files is, you can use plenty of online converting services to ensure this application is run smoothly.
-
-[^enc-ref]: [filehelper.py:24-122](https://github.com/koetjeengdjalanan/NGAGE/blob/main/helper/filehandler.py#L24C1-L24C9)
+NGAGE accepting a CSV file in a variety of encoding [(ref: filehelper.py:24-122)](https://github.com/koetjeengdjalanan/NGAGE/blob/main/helper/filehandler.py#L24C1-L24C9). But, to be safe, just use UTF-8 encoding which is widely acceptable as the standardized encoding for text file. If by any chance you are not sure which encoding your files is, you can use plenty of online converting services to ensure this application is run smoothly.
 
 <details>
 <summary>Encoding List</summary>
@@ -140,6 +139,9 @@ To put your files address to be processed, this application use the text input w
 
 ## Quick Troubleshoot
 
+> [!TIP]
+> The first time you open this application there will be `FileNotFoundError`, don't panic and see [this section](./UseCase.md#noltview).
+
 If you by any reason encounter a crash while using NGAGE, Most of the time it's caused by wrong input. This problem is by no mean justify the dev lack of error handling and has been on the [list](#to-do-list). In the other hand, there are some work around we discovered to help the users. Don't hesitate to open issue or just shout to the dev if you get any issue.
 
 ### Rule of Thumb
@@ -160,13 +162,14 @@ flowchart LR
     ltErr --> still{Error<br>Persist?}
     flErr --> still{Error<br>Persist?}
     still --> |yes| when
-    still --> |no| finish
+    still --> |no| finish([Finish])
 
     click ltErr "https://github.com" "COM-LT-0001" _blank
     click flErr "https://github.com" "COM-FI-0001" _blank
 
 ```
 
+> [!NOTE]
 > Some of the node can be clicked to refer you to the appropriate documentation page.
 
 The devs are aware that the flowchart is very rudimentary and oversimplified.
