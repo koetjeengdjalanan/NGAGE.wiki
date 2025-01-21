@@ -140,7 +140,7 @@ To put your files address to be processed, this application use the text input w
 ## Quick Troubleshoot
 
 > [!TIP]
-> The first time you open this application there will be `FileNotFoundError`, don't panic and see [this section](./UseCase.md#noltview).
+> The first time you open this application there will be `FileNotFoundError`, don't panic and see [this section](UseCase#noltview).
 
 If you by any reason encounter a crash while using NGAGE, Most of the time it's caused by wrong input. This problem is by no mean justify the dev lack of error handling and has been on the [list](#to-do-list). In the other hand, there are some work around we discovered to help the users. Don't hesitate to open issue or just shout to the dev if you get any issue.
 
